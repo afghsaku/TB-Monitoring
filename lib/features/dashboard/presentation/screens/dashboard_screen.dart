@@ -36,7 +36,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
 
     return Scaffold(
       key: _scaffoldKey,
-      drawer: const CustomDrawer(currentRoute: AppRoutes.dashboard),
+      drawer: const CustomDrawer(currentRoute: 'dashboard'),
       appBar: AppBar(
         backgroundColor: AppTheme.blueColor,
         elevation: 0,
